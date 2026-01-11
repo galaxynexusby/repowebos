@@ -22,7 +22,7 @@
         "rootRequired": false,
         "ipkUrl": "https://github.com/webosbrew/youtube-webos/releases/download/v0.4.1/youtube.leanback.v4_0.4.1_all.ipk",
         "ipkHash": {
-          "sha256": "sha256:ef4157292113827cd3bf8980966e75d10ee2f9654cea45b11371b3f32b8e7881"
+          "sha256": "ef4157292113827cd3bf8980966e75d10ee2f9654cea45b11371b3f32b8e7881"
         },
         "ipkSize": 395424
       },
