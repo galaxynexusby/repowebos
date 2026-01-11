@@ -1,0 +1,34 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 14,
+    "maxPage": 1,
+    "itemsTotal": 14
+  },
+  "packages": [
+    
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube AdFree",
+      "iconUri": "https://raw.githubusercontent.com/webosbrew/youtube-webos/main/assets/largeIcon.png",
+      "manifestUrl": "https://github.com/webosbrew/youtube-webos/releases/download/v0.4.1/youtube.leanback.v4.manifest.json",
+      "manifest": {
+        "id": "youtube.leanback.v4",
+        "version": "0.4.1",
+        "type": "web",
+        "title": "YouTube AdFree",
+        "iconUri": "https://raw.githubusercontent.com/webosbrew/youtube-webos/main/assets/largeIcon.png",
+        "sourceUrl": "https://github.com/webosbrew/youtube-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/webosbrew/youtube-webos/releases/download/v0.4.1/youtube.leanback.v4_0.4.1_all.ipk",
+        "ipkHash": {
+          "sha256": "sha256:ef4157292113827cd3bf8980966e75d10ee2f9654cea45b11371b3f32b8e7881"
+        },
+        "ipkSize": 395424
+      },
+      "pool": "main",
+      "shortDescription": null,
+      "fullDescriptionUrl": "apps/youtube.leanback.v4-full_description.html"
+    }
+  ]
+}
